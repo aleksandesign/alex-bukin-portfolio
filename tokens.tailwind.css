@@ -1,0 +1,172 @@
+/* Import after tailwindcss. Width suffixes identify Figma frames. */
+@theme static {
+  --color-page: #F6F6F6;
+  --color-surface: #FFFFFF;
+  --color-ink: #2C2C2C;
+  --color-muted: #A3A3A3;
+  --color-divider: #D9D9D9;
+  --color-action: #292A31;
+  --color-nav: rgb(44 44 44 / 70%);
+  --color-case-title: #000000;
+  --color-case-link: #AF9FFD;
+  --color-linked-surface: #F8F7FF;
+  --color-metrics-green: #E7F9E5;
+  --color-metrics-pink: #FFC7EC;
+
+  --font-portfolio: "Inter", system-ui, sans-serif;
+
+  --text-hero-320: 26px;
+  --text-hero-320--font-weight: 600;
+  --text-hero-320--line-height: 1;
+  --text-hero-320--letter-spacing: -0.05em;
+
+  --text-section-320: 24px;
+  --text-section-320--font-weight: 600;
+  --text-section-320--line-height: 1.05;
+  --text-section-320--letter-spacing: -0.03em;
+
+  --text-case-card-320: 14px;
+  --text-case-card-320--font-weight: 500;
+  --text-case-card-320--line-height: 1.2;
+  --text-case-card-320--letter-spacing: -0.03em;
+
+  --text-hero-768: 48px;
+  --text-hero-768--font-weight: 600;
+  --text-hero-768--line-height: 1;
+  --text-hero-768--letter-spacing: -0.05em;
+
+  --text-section-768: 40px;
+  --text-section-768--font-weight: 600;
+  --text-section-768--line-height: 1.05;
+  --text-section-768--letter-spacing: -0.03em;
+
+  --text-case-card-768: 24px;
+  --text-case-card-768--font-weight: 500;
+  --text-case-card-768--line-height: 1.2;
+  --text-case-card-768--letter-spacing: -0.03em;
+
+  --text-hero-1400: 64px;
+  --text-hero-1400--font-weight: 600;
+  --text-hero-1400--line-height: 1;
+  --text-hero-1400--letter-spacing: -0.05em;
+
+  --text-section-1400: 64px;
+  --text-section-1400--font-weight: 600;
+  --text-section-1400--line-height: 1.05;
+  --text-section-1400--letter-spacing: -0.03em;
+
+  --text-case-card-1400: 32px;
+  --text-case-card-1400--font-weight: 500;
+  --text-case-card-1400--line-height: 1.2;
+  --text-case-card-1400--letter-spacing: -0.03em;
+
+  --text-hero-1920: 96px;
+  --text-hero-1920--font-weight: 600;
+  --text-hero-1920--line-height: 1;
+  --text-hero-1920--letter-spacing: -0.05em;
+
+  --text-section-1920: 72px;
+  --text-section-1920--font-weight: 600;
+  --text-section-1920--line-height: 1.05;
+  --text-section-1920--letter-spacing: -0.03em;
+
+  --text-case-card-1920: 40px;
+  --text-case-card-1920--font-weight: 500;
+  --text-case-card-1920--line-height: 1.2;
+  --text-case-card-1920--letter-spacing: -0.03em;
+
+  --text-hero-2800: 170px;
+  --text-hero-2800--font-weight: 600;
+  --text-hero-2800--line-height: 1;
+  --text-hero-2800--letter-spacing: -0.05em;
+
+  --text-section-2800: 170px;
+  --text-section-2800--font-weight: 600;
+  --text-section-2800--line-height: 1.05;
+  --text-section-2800--letter-spacing: -0.03em;
+
+  --text-case-card-2800: 72px;
+  --text-case-card-2800--font-weight: 500;
+  --text-case-card-2800--line-height: 1.2;
+  --text-case-card-2800--letter-spacing: -0.03em;
+
+  --text-article-section-768: 48px;
+  --text-article-section-768--font-weight: 600;
+  --text-article-section-768--line-height: 1.05;
+  --text-article-section-768--letter-spacing: -0.03em;
+
+  --text-article-body-768: 16px;
+  --text-article-body-768--font-weight: 400;
+  --text-article-body-768--line-height: 1.4;
+  --text-article-body-768--letter-spacing: 0em;
+
+  --text-article-subhead-768: 24px;
+
+  --text-article-section-1920: 56px;
+  --text-article-section-1920--font-weight: 600;
+  --text-article-section-1920--line-height: 1.05;
+  --text-article-section-1920--letter-spacing: -0.03em;
+
+  --text-article-body-1920: 24px;
+  --text-article-body-1920--font-weight: 400;
+  --text-article-body-1920--line-height: 1.4;
+  --text-article-body-1920--letter-spacing: 0em;
+
+  --text-article-subhead-1920: 36px;
+
+  --radius-tile-320: 24px;
+  --radius-case-button-320: 29.2px;
+  --radius-tile-768: 40px;
+  --radius-case-button-768: 73px;
+  --radius-tile-1400: 40px;
+  --radius-case-button-1400: 73px;
+  --radius-tile-1920: 56px;
+  --radius-case-button-1920: 73px;
+  --radius-tile-2800: 100px;
+  --radius-case-button-2800: 73px;
+
+  --spacing-gutter-320: 16px;
+  --spacing-content-320: 288px;
+  --spacing-section-top-320: 32px;
+  --spacing-cases-heading-gap-320: 16px;
+  --spacing-publication-width-320: 240px;
+  --spacing-publication-height-320: 280px;
+  --spacing-gutter-768: 24px;
+  --spacing-content-768: 720px;
+  --spacing-section-top-768: 56px;
+  --spacing-cases-heading-gap-768: 24px;
+  --spacing-publication-width-768: 356px;
+  --spacing-publication-height-768: 368px;
+  --spacing-gutter-1400: 48px;
+  --spacing-content-1400: 1304px;
+  --spacing-section-top-1400: 56px;
+  --spacing-cases-heading-gap-1400: 40px;
+  --spacing-publication-width-1400: 314px;
+  --spacing-publication-height-1400: 368px;
+  --spacing-gutter-1920: 100px;
+  --spacing-content-1920: 1720px;
+  --spacing-section-top-1920: 72px;
+  --spacing-cases-heading-gap-1920: 56px;
+  --spacing-publication-width-1920: 415px;
+  --spacing-publication-height-1920: 488px;
+  --spacing-gutter-2800: 100px;
+  --spacing-content-2800: 2600px;
+  --spacing-section-top-2800: 144px;
+  --spacing-cases-heading-gap-2800: 82px;
+  --spacing-publication-width-2800: 635px;
+  --spacing-publication-height-2800: 740px;
+  --spacing-case-width-2800: 2600px;
+  --spacing-case-height-2800: 860px;
+  --spacing-case-width-1920: 1720px;
+  --spacing-case-height-1920: 560px;
+  --spacing-case-width-1400: 1304px;
+  --spacing-case-height-1400: 440px;
+  --spacing-case-cover-height-320: 176px;
+  --spacing-case-padding-320: 16px;
+  --spacing-link-size-2800: 416px;
+  --spacing-link-icon-2800: 170px;
+  --spacing-link-inset-2800: 64px;
+  --spacing-link-size-320: 140px;
+  --spacing-link-gap-320: 8px;
+  --spacing-article-inset-1920: 290px;
+}
