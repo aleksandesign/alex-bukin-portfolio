@@ -1,6 +1,6 @@
 {
   "name": "bukin-portfolio-components",
   "private": true,
-  "scripts": { "build": "node build.cjs" },
+  "scripts": { "build": "node build.cjs", "build:publications": "node build-publications.cjs" },
   "dependencies": { "react": "18.3.1", "react-dom": "18.3.1" }
 }

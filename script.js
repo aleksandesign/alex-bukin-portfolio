@@ -43,16 +43,6 @@ if (navToggle && navGroup) {
   });
 }
 
-const pubScroll = document.querySelector(".pub-scroll");
-
-if (pubScroll) {
-  pubScroll.scrollLeft = 0;
-
-  window.addEventListener("pageshow", () => {
-    pubScroll.scrollLeft = 0;
-  });
-}
-
 function initHeadingReveal() {
   const mobileQuery = window.matchMedia("(max-width: 768px)");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -105,7 +95,7 @@ function initHeadingReveal() {
   document.querySelectorAll(".hero-title__line").forEach((line, i) => revealLine(line, i));
   document.querySelectorAll(".section-title").forEach(revealWords);
   document.querySelectorAll(".case-body h3").forEach(revealWords);
-  document.querySelectorAll(".pub-text h3").forEach(revealWords);
+  document.querySelectorAll(".publication-row h3").forEach(revealWords);
 
   const observer = new IntersectionObserver(
     (entries) => {

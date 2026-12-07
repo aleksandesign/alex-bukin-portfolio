@@ -32,6 +32,15 @@ function PublicationCard({ title, source, image, mobileImage, href }) {
     h('picture', null, mobileImage && h('source', { media: '(max-width: 600px)', srcSet: mobileImage }), h('img', { src: image, alt: '' })),
     h('div', { 'data-slot': 'card-content' }, h(CardTitle, null, title), h('p', { className: 'meta' }, source)));
 }
+function PublicationRow({ title, source, images, href }) {
+  return h('li', null,
+    h(Card, { as: 'a', variant: 'publication-row', className: 'publication-row', href, target: '_blank', rel: 'noopener' },
+      h('div', { className: 'publication-row__cover' }, images.map(({ name, src }) =>
+        h('img', { key: name, className: `publication-row__image--${name}`, src, alt: '', loading: 'lazy', decoding: 'async' }))),
+      h('div', { 'data-slot': 'card-content', className: 'publication-row__content' },
+        h('p', { className: 'publication-row__source muted' }, source),
+        h(CardTitle, null, title))));
+}
 function LinkTile({ label, href, icon }) {
   return h(Card, { as: 'a', variant: 'link', href }, h('img', { src: icon, alt: '' }), h('span', null, label));
 }
@@ -44,4 +53,4 @@ function ExperienceTable({ rows }) {
     h('thead', null, h('tr', null, ['Период','Компания','Роль','Срок'].map(t => h('th', { key: t, scope: 'col' }, t)))),
     h('tbody', null, rows.map(row => h('tr', { key: row[0] }, row.map((cell, i) => h('td', { key: i }, cell)))))));
 }
-module.exports = { Button, Card, CardTitle, Avatar, Navigation, CaseCard, PublicationCard, LinkTile, Metrics, ExperienceTable };
+module.exports = { Button, Card, CardTitle, Avatar, Navigation, CaseCard, PublicationCard, PublicationRow, LinkTile, Metrics, ExperienceTable };

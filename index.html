@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=39">
+  <link rel="stylesheet" href="styles.css?v=46">
   <script data-goatcounter="https://aleksandesign.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -170,66 +170,16 @@
 
       <section id="publications" class="section section-publications">
         <h2 class="section-title">Публикации</h2>
-        <div class="pub-scroll">
-          <div class="pub-grid">
-          <a class="pub-card" href="https://vc.ru/design/1558154-teper-vy-dizain-lid-kak-vyzhit-i-nachat-performit" target="_blank" rel="noopener">
-            <div class="pub-image"><picture><source media="(max-width: 768px)" srcset="assets/publications/mobile/pub-1.png"><img src="assets/publications/pub-1.png" alt="" loading="lazy"></picture></div>
-            <div class="pub-text">
-              <h3>Теперь вы — дизайн-лид. Как выжить и начать перформить</h3>
-              <p class="muted">Статья, Vc.ru</p>
-            </div>
-          </a>
-          <a class="pub-card" href="https://ux-marafon.ru/speakers/speaker?id=180" target="_blank" rel="noopener">
-            <div class="pub-image"><picture><source media="(max-width: 768px)" srcset="assets/publications/mobile/pub-2.png"><img src="assets/publications/pub-2.png" alt="" loading="lazy"></picture></div>
-            <div class="pub-text">
-              <h3>Менеджер+Дизайнер: как получить максимум эффективности</h3>
-              <p class="muted">Видео, «UX-марафон»</p>
-            </div>
-          </a>
-          <a class="pub-card" href="https://habr.com/ru/companies/magnit/articles/893130/" target="_blank" rel="noopener">
-            <div class="pub-image"><picture><source media="(max-width: 768px)" srcset="assets/publications/mobile/pub-3.png"><img src="assets/publications/pub-3.png" alt="" loading="lazy"></picture></div>
-            <div class="pub-text">
-              <h3>Дизайн в масштабе: как мы ускорили работу, связав макеты и оргструктуру</h3>
-              <p class="muted">Статья, Хабр</p>
-            </div>
-          </a>
-          <a class="pub-card" href="https://vc.ru/marketing/2914735-pereosmyslenie-mehaniki-promokodov-v-prilozhenii-magnit" target="_blank" rel="noopener">
-            <div class="pub-image"><picture><source media="(max-width: 768px)" srcset="assets/publications/mobile/pub-4.png"><img src="assets/publications/pub-4.png" alt="" loading="lazy"></picture></div>
-            <div class="pub-text">
-              <h3>Как мы переосмыслили механику промокодов и увеличили конверсию в заказ</h3>
-              <p class="muted">Статья, Vc.ru</p>
-            </div>
-          </a>
-          <a class="pub-card" href="https://t.me/magnitdesign/778" target="_blank" rel="noopener">
-            <div class="pub-image"><picture><source media="(max-width: 768px)" srcset="assets/publications/mobile/pub-5.png"><img src="assets/publications/pub-5.png" alt="" loading="lazy"></picture></div>
-            <div class="pub-text">
-              <h3>Как прокачать софты без курсов, коучей и магии</h3>
-              <p class="muted">Пост, ТГ-канал «Галя, у нас макет!»</p>
-            </div>
-          </a>
-          <a class="pub-card" href="https://www.youtube.com/watch?v=R03SKyf1TKQ&amp;t=1s" target="_blank" rel="noopener">
-            <div class="pub-image"><picture><source media="(max-width: 768px)" srcset="assets/publications/mobile/pub-6.png"><img src="assets/publications/pub-6.png" alt="" loading="lazy"></picture></div>
-            <div class="pub-text">
-              <h3>Почему дизайнеров не берут на работу — эфир с Марией Чубиной</h3>
-              <p class="muted">Видео, канал «Дизайн тащит»</p>
-            </div>
-          </a>
-          <a class="pub-card" href="https://dsgners.ru/mgntdsgn/13901-portfolio-kak-magnit-kak-privlech-vnimanie-rabotodatelya-s-pomoschyu-klassnyih-keysov" target="_blank" rel="noopener">
-            <div class="pub-image"><picture><source media="(max-width: 768px)" srcset="assets/publications/mobile/pub-7.png"><img src="assets/publications/pub-7.png" alt="" loading="lazy"></picture></div>
-            <div class="pub-text">
-              <h3>Портфолио как магнит — как привлечь внимание с помощью классных кейсов</h3>
-              <p class="muted">Статья, Dsgners.ru</p>
-            </div>
-          </a>
-          <a class="pub-card" href="https://www.youtube.com/@Aleksandesign/videos" target="_blank" rel="noopener">
-            <div class="pub-image"><picture><source media="(max-width: 768px)" srcset="assets/publications/mobile/pub-8.png"><img src="assets/publications/pub-8.png" alt="" loading="lazy"></picture></div>
-            <div class="pub-text">
-              <h3>Интервью проекту Маркировка Марка Серёгина</h3>
-              <p class="muted">Видео, канал «Маркировка»</p>
-            </div>
-          </a>
-        </div>
-        </div>
+        <ul class="publication-list" data-slot="card" role="list">
+          <!-- Publications: npm run build:publications in design-system -->
+          <li><a class="publication-row" href="https://vc.ru/design/1558154-teper-vy-dizain-lid-kak-vyzhit-i-nachat-performit" target="_blank" rel="noopener" data-slot="card" data-variant="publication-row"><div class="publication-row__cover"><img class="publication-row__image--design-lead" src="assets/publications/list/design-lead.png" alt="" loading="lazy" decoding="async"/></div><div data-slot="card-content" class="publication-row__content"><p class="publication-row__source muted">Vc.ru | Статья</p><h3 data-slot="card-title">Теперь вы — дизайн-лид. Как выжить и начать перформить</h3></div></a></li>
+          <li><a class="publication-row" href="https://habr.com/ru/companies/magnit/articles/893130/" target="_blank" rel="noopener" data-slot="card" data-variant="publication-row"><div class="publication-row__cover"><img class="publication-row__image--design-scale" src="assets/publications/list/design-scale.png" alt="" loading="lazy" decoding="async"/></div><div data-slot="card-content" class="publication-row__content"><p class="publication-row__source muted">Хабр | Статья для официального аккаунта Магнит</p><h3 data-slot="card-title">Дизайн в масштабе: как мы ускорили работу, связав макеты и оргструктуру</h3></div></a></li>
+          <li><a class="publication-row" href="https://ux-marafon.ru/speakers/speaker?id=180" target="_blank" rel="noopener" data-slot="card" data-variant="publication-row"><div class="publication-row__cover"><img class="publication-row__image--ux-marathon" src="assets/publications/list/ux-marathon.png" alt="" loading="lazy" decoding="async"/></div><div data-slot="card-content" class="publication-row__content"><p class="publication-row__source muted">UX-марафон | Выступление на конференции</p><h3 data-slot="card-title">Менеджер+Дизайнер: как получить максимум эффективности</h3></div></a></li>
+          <li><a class="publication-row" href="https://vc.ru/marketing/2914735-pereosmyslenie-mehaniki-promokodov-v-prilozhenii-magnit" target="_blank" rel="noopener" data-slot="card" data-variant="publication-row"><div class="publication-row__cover"><img class="publication-row__image--promo-codes" src="assets/publications/list/promo-codes.png" alt="" loading="lazy" decoding="async"/></div><div data-slot="card-content" class="publication-row__content"><p class="publication-row__source muted">Vc.ru | Статья для официального аккаунта Магнит</p><h3 data-slot="card-title">Как мы переосмыслили механику промокодов и увеличили конверсию в заказ</h3></div></a></li>
+          <li><a class="publication-row" href="https://dsgners.ru/mgntdsgn/13901-portfolio-kak-magnit-kak-privlech-vnimanie-rabotodatelya-s-pomoschyu-klassnyih-keysov" target="_blank" rel="noopener" data-slot="card" data-variant="publication-row"><div class="publication-row__cover"><img class="publication-row__image--promo-codes" src="assets/publications/list/promo-codes.png" alt="" loading="lazy" decoding="async"/><img class="publication-row__image--portfolio" src="assets/publications/list/portfolio.png" alt="" loading="lazy" decoding="async"/></div><div data-slot="card-content" class="publication-row__content"><p class="publication-row__source muted">Dsgners.ru | Статья</p><h3 data-slot="card-title">Портфолио как магнит — как привлечь внимание с помощью классных кейсов</h3></div></a></li>
+          <li><a class="publication-row" href="https://youtu.be/iwOACh9R0HU?si=yfSg6HrX_kcjyTft" target="_blank" rel="noopener" data-slot="card" data-variant="publication-row"><div class="publication-row__cover"><img class="publication-row__image--ai-stream" src="assets/publications/list/ai-stream.png" alt="" loading="lazy" decoding="async"/></div><div data-slot="card-content" class="publication-row__content"><p class="publication-row__source muted">YouTube | Совместный эфир с Юлей Урасовой про AI</p><h3 data-slot="card-title">Зачем работать с памятью вместо чата и как обучать ИИ-агента</h3></div></a></li>
+          <!-- End publications -->
+        </ul>
       </section>
 
       <section id="links" class="section section-links">
@@ -270,6 +220,6 @@
   <script src="assets/js/lenis.min.js"></script>
   <script src="smooth-scroll.js?v=1"></script>
   <script src="custom-cursor.js?v=6"></script>
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
